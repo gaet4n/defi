@@ -1,5 +1,5 @@
 // Garde l'appli disponible sans réseau. Les données partagées ne passent pas ici.
-const VERSION = "ses-v1"; // préfixe différent du défi sport : chacun ne vide que ses propres caches
+const VERSION = "ses-v2"; // préfixe différent du défi sport : chacun ne vide que ses propres caches
 const FICHIERS = ["./", "index.html", "style.css", "logique.js", "app.js", "medias.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(

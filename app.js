@@ -1,7 +1,7 @@
 "use strict";
 const $ = (s) => document.querySelector(s);
 const h = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const GAGES_DEPART = ["Offrir un café à l'autre", "Payer le prochain verre", "Une journée sans réseaux sociaux", "Réveil à 6 h le lendemain", "Deux jours sans série ni film", "50 pompes d'affilée"];
+const GAGES_DEPART = []; // aucun gage proposé : ce sont eux qui les écrivent
 const JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."];
 
 /* ---------- mémoire du téléphone ---------- */
